@@ -15,3 +15,5 @@
 - 1.0.1: Hall of Glory, 17 state-derived goals and progress navigation. 12 logic checks and inline syntax passed. Browser/deployment unverified. No spending.
 
 - 1.0.2: Repeatable bulk trade contracts and coastal delivery; resource and gold-cap validation, sales progress preserved. Inline syntax and 14 engine checks passed. Browser/deployment unverified; no spending.
+
+- 1.0.3: Regional panoramas, subtle environmental motion and atlas navigation. Syntax, generated graphics references and initial save round-trip checked. Browser/deployment unverified; no spending.
