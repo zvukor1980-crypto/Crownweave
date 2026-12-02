@@ -1,2 +1,2 @@
-# Crownweave 1.0.1 public test build
-Online iPhone launch /play. Save schema 6 and legacy coast migration retained. Hall of Glory: 17 derived goals with progress bars and navigation, including post-campaign region completion. No extra rewards or transactions. Inline scripts parsed; 12 logic assertions passed. Browser, physical iPhone and Cloudflare deployment unverified.
+# Crownweave 1.0.2 public test build
+Online iPhone launch /play. Save schema 6 unchanged. Four repeatable bulk trade contracts; three unlock after chapter I with a market, fourth after coast expedition. Real-money purchases absent. Inline scripts parsed and 14 engine assertions passed (marine eligibility tested with synthetic fixture). Browser, iPhone and Cloudflare deployment not verified.
