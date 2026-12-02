@@ -9,3 +9,5 @@
 - 0.9.8: Couture collection with individualized colors, titles, gems and motifs. All inline scripts parsed and 30 wardrobe variants generated successfully. Existing online launch and save schema preserved; no spending.
 
 - 0.9.9: Building register and direct upgrades. Inline script syntax and ten engine checks passed. Browser and deployment not verified; no spending.
+
+- 1.0.0 public test: Amber Coast, harbor, lighthouse, Captain Marina and new expedition. Legacy saves extended on decode. Inline script syntax and 15 logic checks passed. Browser/deployment unverified. No spending.

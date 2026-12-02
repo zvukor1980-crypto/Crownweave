@@ -1,2 +1,2 @@
 # Roadmap
-Next: new territories, building illustrations, economic balancing and physical iPhone verification. Safe offline launch remains deferred. No spending without approval.
+Next: browser and physical iPhone verification, regional art, post-campaign repeatable activities, balance and safe offline launch. No spending without approval.

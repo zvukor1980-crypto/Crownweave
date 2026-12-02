@@ -1,2 +1,2 @@
-# Crownweave 0.9.9
-Public test build; online iPhone launch /play. Save schema 6 unchanged. Building register: all eight valley plots, construction status, upgrade costs, gross production delta, shortages, direct upgrades and map navigation. Inline scripts parsed; ten engine assertions passed. Browser and physical iPhone not verified. No real payments.
+# Crownweave 1.0.0 (public test build)
+Online iPhone launch /play. Amber Coast post-campaign region, harbor, lighthouse, Captain Marina, third expedition. Old schema 6 saves with exactly two original regions are migrated on decode. New saves are not guaranteed to load in older builds. Inline scripts parsed and fifteen logic checks passed. Browser, physical iPhone and Cloudflare deployment not verified. No real payments.
