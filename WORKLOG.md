@@ -23,3 +23,5 @@
 - 1.0.6: Type-specific architecture upgrades. Both entrypoints identical; runtime/deployment unverified.
 
 - 1.0.7: Living Kingdom decorative road walkers, clouds and birds; reduced-motion support. Runtime/deployment unverified.
+
+- 1.0.8: Four visual day phases, periodic light rain, road lanterns and fireflies. Runtime/deployment unverified.
