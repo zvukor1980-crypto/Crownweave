@@ -5,3 +5,5 @@
 - 0.9.6: Royal Treasury, net one-cycle forecast and quick gather. Three mobile viewport tests passed using simulated storage. Online launch fix retained; no spending.
 
 - 0.9.7: Royal Court filters, ranks, production comparison and outfit fitting room; no changes to game economy or save schema. Mobile Chromium checks at 375, 390, 430 px passed. No spending.
+
+- 0.9.8: Couture collection with individualized colors, titles, gems and motifs. All inline scripts parsed and 30 wardrobe variants generated successfully. Existing online launch and save schema preserved; no spending.

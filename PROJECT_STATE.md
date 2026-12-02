@@ -1,2 +1,2 @@
-# Crownweave 0.9.7
-Public test build; online iPhone launch /play. Existing save schema 6 unchanged. Royal Court: hero filtering, rank display, projected appointment production changes, full-body outfit preview (all 30 existing outfits). Three mobile Chromium simulated-storage tests passed; physical Safari and Cloudflare deployment not verified. No real payments.
+# Crownweave 0.9.8
+Public test build; online iPhone launch /play. Save schema 6 unchanged. Individual named color palettes and role-themed motifs for all 30 existing court outfits; atlas leader palettes updated too. No new unlocks or purchases. All inline scripts parsed and 30 wardrobe variants generated successfully. Browser, physical iPhone and Cloudflare deployment not verified.
