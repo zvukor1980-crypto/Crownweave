@@ -1,2 +1,2 @@
-# Crownweave 1.0.9 public test build
-Royal Life: five repeatable peaceful errands with hero unlock/level requirements, material costs and gold rewards. Existing save schema unchanged. Both entrypoints identical. Runtime, physical iPhone and deployment unverified. No paid services.
+# Crownweave 1.1.0 public test build
+Royal Adventures: four repeatable timed routes, one active journey, material costs, heroine progression and explicit reward collection. Optional journey field in schema 6 preserves old-save compatibility; validation added. Runtime and deployment unverified. No paid services.

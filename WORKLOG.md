@@ -27,3 +27,5 @@
 - 1.0.8: Four visual day phases, periodic light rain, road lanterns and fireflies. Runtime/deployment unverified.
 
 - 1.0.9: Royal Life repeatable errands with heroine progression and resource validation. Runtime/deployment unverified.
+
+- 1.1.0: Four timed journeys, persisted progress and validated rewards. Runtime/deployment unverified.
