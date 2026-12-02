@@ -1,2 +1,2 @@
-# Crownweave 0.9.6
-Public test build; iPhone online launch /play. Existing save format unchanged. 0.9.6 adds Royal Treasury, one-cycle production forecast and quick gathering. Tested in mobile Chromium at 375, 390, 430 px using simulated localStorage; physical Safari and Cloudflare deployment unverified. No real payments.
+# Crownweave 0.9.7
+Public test build; online iPhone launch /play. Existing save schema 6 unchanged. Royal Court: hero filtering, rank display, projected appointment production changes, full-body outfit preview (all 30 existing outfits). Three mobile Chromium simulated-storage tests passed; physical Safari and Cloudflare deployment not verified. No real payments.
