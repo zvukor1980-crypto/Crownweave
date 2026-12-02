@@ -1,2 +1,2 @@
-# Crownweave 1.0.4 public test build
-Royal Gallery: portrait frames, wardrobe styling, building sprite contrast and atlas borders. Network-first offline fallback added in preceding commit. Save schema 6 unchanged. Both HTML entrypoints identical; physical iPhone and deployment not verified. No paid services.
+# Crownweave 1.0.5 public test build
+Character SVG details: varied face contours and iris colors, eye highlights, hair shine and costume embroidery. Both entrypoints identical; save schema unchanged. Runtime and physical iPhone not verified. No paid services.
