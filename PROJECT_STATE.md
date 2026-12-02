@@ -1,2 +1,2 @@
-# Crownweave 1.0.0 (public test build)
-Online iPhone launch /play. Amber Coast post-campaign region, harbor, lighthouse, Captain Marina, third expedition. Old schema 6 saves with exactly two original regions are migrated on decode. New saves are not guaranteed to load in older builds. Inline scripts parsed and fifteen logic checks passed. Browser, physical iPhone and Cloudflare deployment not verified. No real payments.
+# Crownweave 1.0.1 public test build
+Online iPhone launch /play. Save schema 6 and legacy coast migration retained. Hall of Glory: 17 derived goals with progress bars and navigation, including post-campaign region completion. No extra rewards or transactions. Inline scripts parsed; 12 logic assertions passed. Browser, physical iPhone and Cloudflare deployment unverified.
