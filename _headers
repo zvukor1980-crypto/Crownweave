@@ -3,10 +3,14 @@
   X-Content-Type-Options: nosniff
   Referrer-Policy: no-referrer
 /sw.js
-  Cache-Control: no-cache
+  Cache-Control: no-store
 /index.html
   Cache-Control: no-cache
 /
   Cache-Control: no-cache
 /manifest.webmanifest
   Cache-Control: no-cache
+/repair
+  Cache-Control: no-store
+/repair.html
+  Cache-Control: no-store
