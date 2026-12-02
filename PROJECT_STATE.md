@@ -1,2 +1,2 @@
-# Crownweave 1.0.8 public test build
-Royal Atmosphere: four visual day phases, periodic light rain, road lanterns and nighttime fireflies. Audio retains day/night mapping. Save schema and production unchanged. Entry points identical. Runtime and deployment unverified. No paid services.
+# Crownweave 1.0.9 public test build
+Royal Life: five repeatable peaceful errands with hero unlock/level requirements, material costs and gold rewards. Existing save schema unchanged. Both entrypoints identical. Runtime, physical iPhone and deployment unverified. No paid services.
