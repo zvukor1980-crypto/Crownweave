@@ -1,2 +1,2 @@
-# Crownweave 0.9.8
-Public test build; online iPhone launch /play. Save schema 6 unchanged. Individual named color palettes and role-themed motifs for all 30 existing court outfits; atlas leader palettes updated too. No new unlocks or purchases. All inline scripts parsed and 30 wardrobe variants generated successfully. Browser, physical iPhone and Cloudflare deployment not verified.
+# Crownweave 0.9.9
+Public test build; online iPhone launch /play. Save schema 6 unchanged. Building register: all eight valley plots, construction status, upgrade costs, gross production delta, shortages, direct upgrades and map navigation. Inline scripts parsed; ten engine assertions passed. Browser and physical iPhone not verified. No real payments.

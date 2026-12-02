@@ -7,3 +7,5 @@
 - 0.9.7: Royal Court filters, ranks, production comparison and outfit fitting room; no changes to game economy or save schema. Mobile Chromium checks at 375, 390, 430 px passed. No spending.
 
 - 0.9.8: Couture collection with individualized colors, titles, gems and motifs. All inline scripts parsed and 30 wardrobe variants generated successfully. Existing online launch and save schema preserved; no spending.
+
+- 0.9.9: Building register and direct upgrades. Inline script syntax and ten engine checks passed. Browser and deployment not verified; no spending.
