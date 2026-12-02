@@ -1,2 +1,2 @@
-# Crownweave 1.0.3 public test build
-Online iPhone launch /play. Save schema 6 unchanged. Three original layered SVG regional panoramas, ambient animation, region shortcuts and atlas scroll retention. Inline JS syntax, generated SVG gradient references and initial save round-trip checked. Browser, physical iPhone and Cloudflare deployment not verified. No paid services.
+# Crownweave 1.0.4 public test build
+Royal Gallery: portrait frames, wardrobe styling, building sprite contrast and atlas borders. Network-first offline fallback added in preceding commit. Save schema 6 unchanged. Both HTML entrypoints identical; physical iPhone and deployment not verified. No paid services.
