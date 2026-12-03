@@ -1,2 +1,3 @@
-# Crownweave 1.1.0 public test build
-Royal Adventures: four repeatable timed routes, one active journey, material costs, heroine progression and explicit reward collection. Optional journey field in schema 6 preserves old-save compatibility; validation added. Runtime and deployment unverified. No paid services.
+# Crownweave 2.0.1 release candidate
+
+The production package for the existing Cloudflare Pages project is `crownweave-web.zip`. It adds optional local weather and foreground update checks without changing the `/play` URL, manifest app identity, original icons, or the `crownweave.save.v1` storage key. Production is verified separately by GitHub Actions after deployment.
